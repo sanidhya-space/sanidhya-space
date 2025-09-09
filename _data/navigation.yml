@@ -1,0 +1,22 @@
+# Site navigation links
+
+- title: Projects
+  url: /projects/
+  excerpt: "Project Portfolio"
+  image: sitenav/projects.gif
+
+- title: Blog
+  url: /blogs/
+  excerpt: "Articles on Space, Technology and Life in General "
+  image: sitenav/blogs.gif
+
+- title: Photography
+  url: https://www.playbook.com/s/sanidhya-space/sanidhya-space
+  excerpt: "Check out some of my clicks"
+  image: sitenav/photography.gif
+
+- title: About
+  url: /about/
+  excerpt: "Know more about me!"
+  image: sitenav/aboutme.gif
+
